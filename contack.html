@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap Navbar Fixed</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  </head>
+
+  <body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-dark">
+  <div class="container-fluid">
+    <a class="link-primary link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover px-2" href="#">Accessories</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-4">
+
+        <li class="nav-item">
+          <a class="link-primary link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover" href="index3.html">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="link-primary link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover" href="apple.html">Apple</a>
+        </li>
+
+        <!-- Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="link-primary link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+            Dropdown
+          </a>
+
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="About.html">About</a></li>
+            <li><a class="dropdown-item" href="phone.html">Phones</a></li>
+            <li><hr class="dropdown-divider"></li>
+          </ul>
+        </li>
+
+        <!-- Contack moved OUTSIDE dropdown -->
+        <li class="nav-item">
+          <a class="link-primary link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover" href="contack.html">Contack</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="link-primary link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover" aria-disabled="true">Disabled</a>
+        </li>
+
+      </ul>
+
+      <form class="d-flex">
+        <input class="form-control me-2" type="search" placeholder="Search">
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+
+    </div>
+  </div>
+</nav>
+
+    <!-- CONTACT SECTION -->
+    <div class="container mt-5">
+      <h1 class="text-center">Contacts Us</h1>
+      <br>
+
+      <div class="row row-cols-1 row-cols-md-2">
+
+        <div class="col">
+          <div class="mb-3">
+            <label class="form-label">Email address</label>
+            <input type="email" class="form-control" placeholder="name@example.com">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea class="form-control" rows="3"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Confirm identity</button>
+        </div>
+
+        <div class="col">
+          <img src="img/bg2.jpg" alt="bg" class="img-fluid">
+        </div>
+
+      </div>
+    </div>
+
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  </body>
+</html>
